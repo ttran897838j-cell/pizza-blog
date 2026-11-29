@@ -1,21 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pizza Blog</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentic Neapolitan Pizza Recipe</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #2c2c2c;
+            background-color: #faf8f5;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #b22222;
+            margin-bottom: 10px;
+        }
+        .pizza-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .card {
+            background: white;
+            padding: 25px 30px;
+            margin-top: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #2e6f40;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 8px;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Pizza Blog</h1>
-    <p>Recipes, tips, and adventures in pizza making.</p>
-  </header>
 
-  <main>
-    <article>
-      <h2>My First Pizza</h2>
-      <p>Welcome! I’ll be sharing pizza recipes and tips here.</p>
-    </article>
-  </main>
+    <header>
+        <h1>Authentic Neapolitan Margherita Pizza</h1>
+        <p>Soft, airy crust topped with crushed San Marzano tomatoes, fresh mozzarella, and basil.</p>
+    </header>
+
+    <!-- Pizza Image -->
+    <img 
+        src="https://unsplash.com" 
+        alt="Freshly baked Neapolitan Margherita pizza with basil leaves" 
+        class="pizza-img"
+    >
+
+    <!-- Ingredients Section -->
+    <div class="card">
+        <h2>Ingredients (Makes 2 Pizzas)</h2>
+        <ul>
+            <li><strong>Flour:</strong> 325g (about 2 ½ cups) Tipo 00 flour</li>
+            <li><strong>Water:</strong> 210ml (about ¾ cup + 2 tbsp) lukewarm water</li>
+            <li><strong>Salt:</strong> 10g (1 ½ tsp) fine sea salt</li>
+            <li><strong>Yeast:</strong> 1g (¼ tsp) active dry yeast</li>
+            <li><strong>Sauce:</strong> 1 can (14 oz) whole peeled San Marzano tomatoes, crushed by hand with a pinch of salt</li>
+            <li><strong>Toppings:</strong> 200g fresh mozzarella (fior di latte), fresh basil leaves, and extra-virgin olive oil</li>
+        </ul>
+    </div>
+
+    <!-- Steps Section -->
+    <div class="card">
+        <h2>Step-by-Step Instructions</h2>
+        <ol>
+            <li><strong>Mix the dough:</strong> Dissolve the yeast in lukewarm water. Gradually add the Tipo 00 flour and mix until a rough dough forms, then knead in the salt.</li>
+            <li><strong>Knead & rest:</strong> Knead on a clean surface for 10 minutes until smooth and elastic. Cover and let rest at room temperature for 2 hours.</li>
+            <li><strong>Shape into balls:</strong> Divide the dough into 2 equal pieces, tuck the edges underneath to form tight balls, and let them rise in a covered container for 6–8 hours (or overnight in the fridge).</li>
+            <li><strong>Preheat the oven:</strong> Place a pizza stone or baking steel on the top rack and preheat your oven to its highest setting (500°F–550°F / 260°C–290°C) for at least 45 minutes.</li>
+            <li><strong>Stretch the dough:</strong> Gently press the dough from the center outward on a lightly floured surface, leaving a 1-inch puffy border (the <em>cornicione</em>). Never use a rolling pin.</li>
+            <li><strong>Add toppings:</strong> Spoon a thin layer of crushed tomatoes over the center, scatter torn pieces of fresh mozzarella, add a few basil leaves, and drizzle lightly with olive oil.</li>
+            <li><strong>Bake:</strong> Slide the pizza onto the hot stone and bake for 5–7 minutes until the crust is puffed with charred leopard spots and the cheese is bubbling.</li>
+        </ol>
+    </div>
+
 </body>
 </html>
